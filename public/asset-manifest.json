@@ -354,6 +354,10 @@
       "sha256": "7253292f2a8acca3484a13595a3e1915d461bb3d1eda4b66e6a8aec4a9315687",
       "bytes": 62905
     },
+    "research/surveys/72b13175515c6e175a59d8e3a23ccb76274d9e88c7461a001db22e68b50cb015/andromeda-survey/images/ngc1333-660879bea51c.jpg": {
+      "sha256": "72b13175515c6e175a59d8e3a23ccb76274d9e88c7461a001db22e68b50cb015",
+      "bytes": 2997317
+    },
     "research/surveys/72f5caff4a20a7eda999c51b5d2bc74f1b504ba5b2f955bb03452dee3e53d805/andromeda-survey/images/andromeda-galaxy-2040a432e445.jpg": {
       "sha256": "72f5caff4a20a7eda999c51b5d2bc74f1b504ba5b2f955bb03452dee3e53d805",
       "bytes": 15668077
@@ -577,6 +581,14 @@
     "research/surveys/faf68fdb51297f992e9d02c5e8580ffa0facd10fda4c853747cc91e4c5daa292/cepheus-cygnus-survey/images/dark-shark-wolfs-cave-952034cc7c2d.jpg": {
       "sha256": "faf68fdb51297f992e9d02c5e8580ffa0facd10fda4c853747cc91e4c5daa292",
       "bytes": 3278986
+    },
+    "research/surveys/fca0bf4b8386ce5a7882294e47d0768db0e4fea06c857857c53a264e55d9e6cd/andromeda-survey/heroes/milky-way-andromeda-perseus-and-cassiopeia-compact-scale-map-70aaf17bd6.jpg": {
+      "sha256": "fca0bf4b8386ce5a7882294e47d0768db0e4fea06c857857c53a264e55d9e6cd",
+      "bytes": 270902
+    },
+    "research/surveys/fca0bf4b8386ce5a7882294e47d0768db0e4fea06c857857c53a264e55d9e6cd/andromeda-survey/heroes/project-hero.jpg": {
+      "sha256": "fca0bf4b8386ce5a7882294e47d0768db0e4fea06c857857c53a264e55d9e6cd",
+      "bytes": 270902
     },
     "research/surveys/fee0de94d0a151d634d69fade68f83fdbbe6c2e4c07e6295da7eec18b8fd3210/sagittarius-survey/images/m11-2a5e66918f62.jpg": {
       "sha256": "fee0de94d0a151d634d69fade68f83fdbbe6c2e4c07e6295da7eec18b8fd3210",
