@@ -2,6 +2,14 @@
   "version": 1,
   "repository": "surveys2026",
   "assets": {
+    "research/surveys/0124266655c74b90b970c5ef1f1d876acc9100653cdce927ed39e0fd132bf7f8/cygnus-vulpecula-survey/heroes/milky-way-cygnus-and-vulpecula-compact-scale-map-0081b45ee1.jpg": {
+      "sha256": "0124266655c74b90b970c5ef1f1d876acc9100653cdce927ed39e0fd132bf7f8",
+      "bytes": 291748
+    },
+    "research/surveys/0124266655c74b90b970c5ef1f1d876acc9100653cdce927ed39e0fd132bf7f8/cygnus-vulpecula-survey/heroes/project-hero.jpg": {
+      "sha256": "0124266655c74b90b970c5ef1f1d876acc9100653cdce927ed39e0fd132bf7f8",
+      "bytes": 291748
+    },
     "research/surveys/03a199a10ca7d04f23523f97f0d04df33dc4a5737d10d806b5e326c8090fcf80/custom-rig-fov-survey/thumbnails/ngc281-s30-pro-b699238312.jpg": {
       "sha256": "03a199a10ca7d04f23523f97f0d04df33dc4a5737d10d806b5e326c8090fcf80",
       "bytes": 69183
@@ -53,6 +61,14 @@
     "research/surveys/1f1a4fab915575b8393bd4f3f3401aadf5ec45fb2818e8881204c50c1c1720e4/custom-rig-fov-survey/images/m51-f30-da8e3a70d6.jpg": {
       "sha256": "1f1a4fab915575b8393bd4f3f3401aadf5ec45fb2818e8881204c50c1c1720e4",
       "bytes": 589692
+    },
+    "research/surveys/214649e7d4d3a614829dd0e90532710482d2d3455c17214de6348cb5ac413af8/backyard-milkyway-survey/heroes/milky-way-cepheus-through-vulpecula-compact-scale-map-6a754a220b.jpg": {
+      "sha256": "214649e7d4d3a614829dd0e90532710482d2d3455c17214de6348cb5ac413af8",
+      "bytes": 288532
+    },
+    "research/surveys/214649e7d4d3a614829dd0e90532710482d2d3455c17214de6348cb5ac413af8/backyard-milkyway-survey/heroes/project-hero.jpg": {
+      "sha256": "214649e7d4d3a614829dd0e90532710482d2d3455c17214de6348cb5ac413af8",
+      "bytes": 288532
     },
     "research/surveys/2245563d7f47bb8473884f21b01ff51c30eecdc17e42caea11d40a73e971b720/custom-rig-fov-survey/thumbnails/m16-s30-pro-bcc5288282.jpg": {
       "sha256": "2245563d7f47bb8473884f21b01ff51c30eecdc17e42caea11d40a73e971b720",
@@ -513,6 +529,14 @@
     "research/surveys/dd03e37ad429f3687910f1e77f360b3f2c6b93c48acb0f2c18ebb8e3b6d5ebaa/backyard-milkyway-survey/heroes/project-hero.jpg": {
       "sha256": "dd03e37ad429f3687910f1e77f360b3f2c6b93c48acb0f2c18ebb8e3b6d5ebaa",
       "bytes": 271980
+    },
+    "research/surveys/dd0ea3fed6f6fddd748ef4fce525a0d369e8aef5bb770af127bdca00e584fb55/backyard-milkyway-survey/images/tulip-09cb090fb67f.jpg": {
+      "sha256": "dd0ea3fed6f6fddd748ef4fce525a0d369e8aef5bb770af127bdca00e584fb55",
+      "bytes": 3690480
+    },
+    "research/surveys/dd0ea3fed6f6fddd748ef4fce525a0d369e8aef5bb770af127bdca00e584fb55/cygnus-vulpecula-survey/images/tulip-nebula-09cb090fb67f.jpg": {
+      "sha256": "dd0ea3fed6f6fddd748ef4fce525a0d369e8aef5bb770af127bdca00e584fb55",
+      "bytes": 3690480
     },
     "research/surveys/de18cdddc979bd3c7f282a80b1409ab793cf0f3b015c193ce17c2acdbd2a7fdf/backyard-milkyway-survey/images/tulip-e1f9f5f1bdab.jpg": {
       "sha256": "de18cdddc979bd3c7f282a80b1409ab793cf0f3b015c193ce17c2acdbd2a7fdf",
