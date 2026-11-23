@@ -182,6 +182,10 @@
       "sha256": "41440289f997b6c3aebf91c39767e0469b9547f0ade2bb49b3beb12d9f747a94",
       "bytes": 909720
     },
+    "research/surveys/427d6f0abc4e6a0b0ec7edbec972cf37ea27a67c718380296a1b489da437d713/orion-survey/images/orion-belt-to-sword-ac43d4832d1d.jpg": {
+      "sha256": "427d6f0abc4e6a0b0ec7edbec972cf37ea27a67c718380296a1b489da437d713",
+      "bytes": 3153645
+    },
     "research/surveys/44ef5192c4df3c988e38af10390f467cc58847c824eec7362ac0ca61ee0cfc11/andromeda-survey/images/heart-nebula-3c8afa70283f.jpg": {
       "sha256": "44ef5192c4df3c988e38af10390f467cc58847c824eec7362ac0ca61ee0cfc11",
       "bytes": 7633332
@@ -205,6 +209,14 @@
     "research/surveys/470a2a2c61cd5e86cf33accec9ad11e36d3772356bd8c59ee0547e25a48ccb6b/andromeda-survey/heroes/project-hero.jpg": {
       "sha256": "470a2a2c61cd5e86cf33accec9ad11e36d3772356bd8c59ee0547e25a48ccb6b",
       "bytes": 270535
+    },
+    "research/surveys/4abaa134006da93a9a8644c14b37e5a78acec838beeaf32668aa6d630d779902/andromeda-survey/images/california-nebula-85c4a6eac2d4.jpg": {
+      "sha256": "4abaa134006da93a9a8644c14b37e5a78acec838beeaf32668aa6d630d779902",
+      "bytes": 3858368
+    },
+    "research/surveys/4abaa134006da93a9a8644c14b37e5a78acec838beeaf32668aa6d630d779902/auriga-survey/images/california-85c4a6eac2d4.jpg": {
+      "sha256": "4abaa134006da93a9a8644c14b37e5a78acec838beeaf32668aa6d630d779902",
+      "bytes": 3858368
     },
     "research/surveys/4cd5ce2f1b85bef7a45b8bdf42ddd94db0c7a6856ef53222811eab23ef149b2c/backyard-milkyway-survey/images/sadr-region-d0a6300c8bea.jpg": {
       "sha256": "4cd5ce2f1b85bef7a45b8bdf42ddd94db0c7a6856ef53222811eab23ef149b2c",
@@ -430,6 +442,10 @@
       "sha256": "9097c41b5ee41eb766948e37a20e9f955d0a6650c3c22d3dcc1868c244ef11a4",
       "bytes": 263804
     },
+    "research/surveys/9151c32c340d62f9ba284a13ee8e9e0e92e332e9685c4fd8a71ebba93d31ce43/auriga-survey/heroes/milky-way-auriga-and-its-surroundings-compact-scale-map-87f230d954.jpg": {
+      "sha256": "9151c32c340d62f9ba284a13ee8e9e0e92e332e9685c4fd8a71ebba93d31ce43",
+      "bytes": 200959
+    },
     "research/surveys/92e6068d2874f6a243cb42923c0d757b2300adcc4ce339b4b7669e81d38acc3c/custom-rig-fov-survey/images/m16-f30-30b615735f.jpg": {
       "sha256": "92e6068d2874f6a243cb42923c0d757b2300adcc4ce339b4b7669e81d38acc3c",
       "bytes": 690758
@@ -450,6 +466,10 @@
       "sha256": "98e3f52fbfff5fc1c2e18764c7a8133987e5b12a918bf571aa9c6ccf49ea1f8a",
       "bytes": 483486
     },
+    "research/surveys/99cb278136648c8fb08bd30ce1738e5d3bcdca02ce6a943ccf448b7db1c771ae/orion-survey/heroes/milky-way-orion-and-the-winter-sky-compact-scale-map-a9d09ff88f.jpg": {
+      "sha256": "99cb278136648c8fb08bd30ce1738e5d3bcdca02ce6a943ccf448b7db1c771ae",
+      "bytes": 248316
+    },
     "research/surveys/9a81817c7efd26b2742c9595e5488a3b1202a54b1b478bbe1682faef35d14f84/custom-rig-fov-survey/images/m51-woz61-f3034d896a.jpg": {
       "sha256": "9a81817c7efd26b2742c9595e5488a3b1202a54b1b478bbe1682faef35d14f84",
       "bytes": 561235
@@ -457,6 +477,10 @@
     "research/surveys/9e354d206eb11f5ad1470e835de128dbcff56c213e60a33913cc9e32cf026da3/andromeda-survey/images/ngc1333-f2daa96fa107.jpg": {
       "sha256": "9e354d206eb11f5ad1470e835de128dbcff56c213e60a33913cc9e32cf026da3",
       "bytes": 2049625
+    },
+    "research/surveys/9e39a1f2c0bda8c966e6a90490895e703a72f8228da9f7a92dce06e1d2953d7c/andromeda-survey/heroes/milky-way-andromeda-perseus-and-cassiopeia-compact-scale-map-5881f51dc6.jpg": {
+      "sha256": "9e39a1f2c0bda8c966e6a90490895e703a72f8228da9f7a92dce06e1d2953d7c",
+      "bytes": 272344
     },
     "research/surveys/a49e16880c4c897507fe21a72ef1251e6748980176fba6287f1733cd0241a020/andromeda-survey/heroes/milky-way-andromeda-perseus-and-cassiopeia-compact-scale-map-f8a82f395b.jpg": {
       "sha256": "a49e16880c4c897507fe21a72ef1251e6748980176fba6287f1733cd0241a020",
