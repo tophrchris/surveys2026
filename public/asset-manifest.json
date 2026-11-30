@@ -142,6 +142,14 @@
       "sha256": "33cd52a0305014bde1a67c7a31698049349f2ae4188bca591ab2212c67c1eccf",
       "bytes": 263657
     },
+    "research/surveys/3462ea533311afe1f99d262b655e5e50e74148e72d72700ac48f8e9e6e9484cb/orion-survey/heroes/milky-way-orion-and-the-winter-sky-compact-scale-map-7e3c911d03.jpg": {
+      "sha256": "3462ea533311afe1f99d262b655e5e50e74148e72d72700ac48f8e9e6e9484cb",
+      "bytes": 231912
+    },
+    "research/surveys/3462ea533311afe1f99d262b655e5e50e74148e72d72700ac48f8e9e6e9484cb/orion-survey/heroes/project-hero.jpg": {
+      "sha256": "3462ea533311afe1f99d262b655e5e50e74148e72d72700ac48f8e9e6e9484cb",
+      "bytes": 231912
+    },
     "research/surveys/3734d96db6d3b1fc247b109b4145acdd580985c8ec98d8a369783466d5f3a3b3/andromeda-survey/images/m34-278e514f0ac2.jpg": {
       "sha256": "3734d96db6d3b1fc247b109b4145acdd580985c8ec98d8a369783466d5f3a3b3",
       "bytes": 3388012
@@ -370,6 +378,10 @@
       "sha256": "72b13175515c6e175a59d8e3a23ccb76274d9e88c7461a001db22e68b50cb015",
       "bytes": 2997317
     },
+    "research/surveys/72f2170b2e66a7da4f7e0b72deaa25ab2c9ba1c25934314ee35b1f702ae79650/orion-survey/images/cosmic-keyhole-861a101e0639.jpg": {
+      "sha256": "72f2170b2e66a7da4f7e0b72deaa25ab2c9ba1c25934314ee35b1f702ae79650",
+      "bytes": 1672548
+    },
     "research/surveys/72f5caff4a20a7eda999c51b5d2bc74f1b504ba5b2f955bb03452dee3e53d805/andromeda-survey/images/andromeda-galaxy-2040a432e445.jpg": {
       "sha256": "72f5caff4a20a7eda999c51b5d2bc74f1b504ba5b2f955bb03452dee3e53d805",
       "bytes": 15668077
@@ -577,6 +589,10 @@
     "research/surveys/e03b63f062077fab384c3f1b22e2082bcba5bc1048a0bfbf74b5e3cec1efad0b/cepheus-cygnus-survey/images/wizard-nebula-e258b3b2180e.jpg": {
       "sha256": "e03b63f062077fab384c3f1b22e2082bcba5bc1048a0bfbf74b5e3cec1efad0b",
       "bytes": 10016635
+    },
+    "research/surveys/ef3f95d73b94962fcce8e6ac138c2fef1362c8b266c299462b6d3932dc765708/orion-survey/images/orion-belt-to-sword-69efc89185d4.jpg": {
+      "sha256": "ef3f95d73b94962fcce8e6ac138c2fef1362c8b266c299462b6d3932dc765708",
+      "bytes": 15232451
     },
     "research/surveys/ef8d7437ebdd71601f49f5e1083e6d3a7c611abb853768a16c01150acf72b926/orion-survey/images/orion-nebula-ba795fa95ccf.jpg": {
       "sha256": "ef8d7437ebdd71601f49f5e1083e6d3a7c611abb853768a16c01150acf72b926",
