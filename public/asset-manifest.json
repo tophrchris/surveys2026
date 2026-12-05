@@ -82,6 +82,14 @@
       "sha256": "269fb844eb924b793c073f5976303a275c879b35e02c4c14055e78bcb4cfbd44",
       "bytes": 49809
     },
+    "research/surveys/27148edf1b215bd23fc34be8c0ea43bbfb00f31a9bdfdf1e6fde66615f3f27e3/orion-survey/heroes/milky-way-orion-and-the-winter-sky-compact-scale-map-7dbcedbbd5.jpg": {
+      "sha256": "27148edf1b215bd23fc34be8c0ea43bbfb00f31a9bdfdf1e6fde66615f3f27e3",
+      "bytes": 249609
+    },
+    "research/surveys/27148edf1b215bd23fc34be8c0ea43bbfb00f31a9bdfdf1e6fde66615f3f27e3/orion-survey/heroes/project-hero.jpg": {
+      "sha256": "27148edf1b215bd23fc34be8c0ea43bbfb00f31a9bdfdf1e6fde66615f3f27e3",
+      "bytes": 249609
+    },
     "research/surveys/28f8b88a6d49810cde9566e8bf35093ccfc2465dac83f50ab4971a8cd2db9f5f/andromeda-survey/images/pleiades-3bad9d92020d.jpg": {
       "sha256": "28f8b88a6d49810cde9566e8bf35093ccfc2465dac83f50ab4971a8cd2db9f5f",
       "bytes": 6889916
@@ -189,6 +197,10 @@
     "research/surveys/41440289f997b6c3aebf91c39767e0469b9547f0ade2bb49b3beb12d9f747a94/custom-rig-fov-survey/images/m51-s50-7457120417.jpg": {
       "sha256": "41440289f997b6c3aebf91c39767e0469b9547f0ade2bb49b3beb12d9f747a94",
       "bytes": 909720
+    },
+    "research/surveys/427d6f0abc4e6a0b0ec7edbec972cf37ea27a67c718380296a1b489da437d713/orion-survey/images/horsehead-nebula-ac43d4832d1d.jpg": {
+      "sha256": "427d6f0abc4e6a0b0ec7edbec972cf37ea27a67c718380296a1b489da437d713",
+      "bytes": 3153645
     },
     "research/surveys/427d6f0abc4e6a0b0ec7edbec972cf37ea27a67c718380296a1b489da437d713/orion-survey/images/orion-belt-to-sword-ac43d4832d1d.jpg": {
       "sha256": "427d6f0abc4e6a0b0ec7edbec972cf37ea27a67c718380296a1b489da437d713",
@@ -522,6 +534,10 @@
       "sha256": "acc62f0805f88bdd56150b19b50c63834f3de8a73c2b710c05cc9344d07809f9",
       "bytes": 1876247
     },
+    "research/surveys/af17caf8daa8506113c87c67980e247fd99b3a8e0d78b4d9213d1c3f306d800c/orion-survey/images/barnards-loop-a83b42db07e5.jpg": {
+      "sha256": "af17caf8daa8506113c87c67980e247fd99b3a8e0d78b4d9213d1c3f306d800c",
+      "bytes": 28026301
+    },
     "research/surveys/b6bdeb2bb71775e02ecf693036143b588fcbe8c4819cc13031ee504147462455/backyard-milkyway-survey/images/butterfly-crescent-c7b365598049.jpg": {
       "sha256": "b6bdeb2bb71775e02ecf693036143b588fcbe8c4819cc13031ee504147462455",
       "bytes": 48271519
@@ -589,6 +605,10 @@
     "research/surveys/e03b63f062077fab384c3f1b22e2082bcba5bc1048a0bfbf74b5e3cec1efad0b/cepheus-cygnus-survey/images/wizard-nebula-e258b3b2180e.jpg": {
       "sha256": "e03b63f062077fab384c3f1b22e2082bcba5bc1048a0bfbf74b5e3cec1efad0b",
       "bytes": 10016635
+    },
+    "research/surveys/ea68d47c6ffa2f07dec330f8104c1fee4eed5692032b57a4174cd8c670f9bd0a/orion-survey/images/lowers-nebula-45e4db2e1cfc.jpg": {
+      "sha256": "ea68d47c6ffa2f07dec330f8104c1fee4eed5692032b57a4174cd8c670f9bd0a",
+      "bytes": 1128094
     },
     "research/surveys/ef3f95d73b94962fcce8e6ac138c2fef1362c8b266c299462b6d3932dc765708/orion-survey/images/orion-belt-to-sword-69efc89185d4.jpg": {
       "sha256": "ef3f95d73b94962fcce8e6ac138c2fef1362c8b266c299462b6d3932dc765708",
