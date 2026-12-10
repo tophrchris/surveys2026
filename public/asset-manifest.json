@@ -74,6 +74,10 @@
       "sha256": "2245563d7f47bb8473884f21b01ff51c30eecdc17e42caea11d40a73e971b720",
       "bytes": 33035
     },
+    "research/surveys/2434f2814346a27a5559adae571fdd52ea570b6f073347def1da5eed60cf4832/orion-survey/images/orion-nebula-d63ce1e49a38.jpg": {
+      "sha256": "2434f2814346a27a5559adae571fdd52ea570b6f073347def1da5eed60cf4832",
+      "bytes": 1602470
+    },
     "research/surveys/2590898467344707cef7502037dbd01e27ffe7de9082f046fb7957f89d7f3584/custom-rig-fov-survey/images/ngc6888-woz61-7700bbd3e8.jpg": {
       "sha256": "2590898467344707cef7502037dbd01e27ffe7de9082f046fb7957f89d7f3584",
       "bytes": 702704
@@ -629,6 +633,10 @@
     "research/surveys/f01e69477c806308378226e1296915e1c252bc07c4835707f4ebf166d8d6bcf6/orion-survey/images/witch-head-nebula-84fc1a2ebda8.jpg": {
       "sha256": "f01e69477c806308378226e1296915e1c252bc07c4835707f4ebf166d8d6bcf6",
       "bytes": 17110592
+    },
+    "research/surveys/f461887a8e6d0d26fb677da338bf8c1933b85c803f710b3d4680c0626fb849e8/orion-survey/heroes/milky-way-orion-and-the-winter-sky-compact-scale-map-36d6a6da91.jpg": {
+      "sha256": "f461887a8e6d0d26fb677da338bf8c1933b85c803f710b3d4680c0626fb849e8",
+      "bytes": 245003
     },
     "research/surveys/f8f889d5ac95d36adb8198c44da3ede1f06218ebcfe139ea06b8d784d250cd28/andromeda-survey/images/california-nebula-e34ed0220685.jpg": {
       "sha256": "f8f889d5ac95d36adb8198c44da3ede1f06218ebcfe139ea06b8d784d250cd28",
