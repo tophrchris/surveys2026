@@ -118,6 +118,10 @@
       "sha256": "2bf86e4e5c7d6eded21db96d02d74c40197db9928423cd84e67130a04bd03ed0",
       "bytes": 20797484
     },
+    "research/surveys/2c2f115caacb6753c0cda73c3315e10c2f054ee3e343d54adbb8197aa81db46f/orion-survey/images/orion-nebula-ba820f284ea3.jpg": {
+      "sha256": "2c2f115caacb6753c0cda73c3315e10c2f054ee3e343d54adbb8197aa81db46f",
+      "bytes": 1988560
+    },
     "research/surveys/2d3940cba7fc8cbc644e97c053a20605965ef39b1c984653f33b81646d0c32f5/custom-rig-fov-survey/heroes/m16-registered-hero-92f658bd93.jpg": {
       "sha256": "2d3940cba7fc8cbc644e97c053a20605965ef39b1c984653f33b81646d0c32f5",
       "bytes": 290580
@@ -497,6 +501,14 @@
     "research/surveys/9743834ae3b4d9507186596594ee2e3880ea4af000ab9798e3abee0bfea06191/sagittarius-survey/images/eagle-detail-f3ff8e2aa77d.jpg": {
       "sha256": "9743834ae3b4d9507186596594ee2e3880ea4af000ab9798e3abee0bfea06191",
       "bytes": 960565
+    },
+    "research/surveys/98c337c82190c64c7838fb90af51c5ff6f93b3d69554379d6742629a4ced3aea/orion-survey/heroes/milky-way-orion-and-the-winter-sky-compact-scale-map-7a5d75364d.jpg": {
+      "sha256": "98c337c82190c64c7838fb90af51c5ff6f93b3d69554379d6742629a4ced3aea",
+      "bytes": 247804
+    },
+    "research/surveys/98c337c82190c64c7838fb90af51c5ff6f93b3d69554379d6742629a4ced3aea/orion-survey/heroes/project-hero.jpg": {
+      "sha256": "98c337c82190c64c7838fb90af51c5ff6f93b3d69554379d6742629a4ced3aea",
+      "bytes": 247804
     },
     "research/surveys/98e3f52fbfff5fc1c2e18764c7a8133987e5b12a918bf571aa9c6ccf49ea1f8a/custom-rig-fov-survey/images/m16-woz61-9e8eeac1c8.jpg": {
       "sha256": "98e3f52fbfff5fc1c2e18764c7a8133987e5b12a918bf571aa9c6ccf49ea1f8a",
